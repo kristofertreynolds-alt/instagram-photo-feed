@@ -1,0 +1,28 @@
+body{
+    background:gray;
+    margin: 0;
+}
+#navigation {
+			background-color: #f1f1f1;
+			text-align: center;
+			padding: 10px;
+		}
+		#wrapper {
+			max-width: 600px;
+			margin: 0 auto;
+			padding: 20px;
+		}
+		.post {
+			background-color: #fff;
+			border: 1px solid #ddd;
+			padding: 20px;
+			margin-bottom: 20px;
+		}
+		.title{
+			display: flex;
+			justify-content: space-between;
+		}
+		.photo img {
+			max-width: 100%;
+			height: auto;	
+		}
